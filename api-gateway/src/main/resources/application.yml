@@ -23,6 +23,12 @@ spring:
             - Path=/api/inventory/**
           filters:
             - AuthorizationHeader
+        - id: notacredito-service
+          uri: lb://notacredito-service
+          predicates:
+            - Path=/api/notas-credito/**
+          filters:
+            - AuthorizationHeader
 
 eureka:
   instance:
