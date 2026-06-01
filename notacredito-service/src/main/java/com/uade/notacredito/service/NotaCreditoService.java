@@ -1,8 +1,10 @@
 package com.uade.notacredito.service;
 
+import com.uade.notacredito.application.port.in.NotaCreditoUseCase;
 import com.uade.notacredito.application.port.out.NotaCreditoPersistencePort;
 import com.uade.notacredito.model.NotaCredito;
 import org.springframework.stereotype.Service;
+
 
 
 import java.util.List;
